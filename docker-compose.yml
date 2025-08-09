@@ -1,0 +1,8 @@
+version: '3'
+
+services:
+  tcp-balancer:
+    build: .
+    ports:
+      - "9443:9443"
+    restart: unless-stopped
